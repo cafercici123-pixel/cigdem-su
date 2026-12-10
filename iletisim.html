@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Çiğdem Su sipariş ve iletişim formu.">
+  <title>İletişim / Sipariş | Çiğdem Su</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="kapsayici ust-ic">
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="">Çiğdem Su</a>
+      <button class="menu-btn" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="menuListe">☰</button>
+      <nav aria-label="Ana menü">
+        <ul id="menuListe">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="urunler.html">Ürünler</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html" class="aktif" aria-current="page">İletişim / Sipariş</a></li>
+          <li><a href="urunler.html">🛒 Sepet<span class="sepet-rozet" id="sepetRozet">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="bolum">
+      <div class="kapsayici">
+        <div class="baslik">
+          <h2>İletişim ve Sipariş</h2>
+          <p>Formu doldurun, sizi arayalım.</p>
+        </div>
+        <div class="iki-sutun">
+          <div>
+            <div class="basari-kutu" id="basariKutu" role="status" hidden></div>
+            <div class="ozet-kutu" id="sepetOzet"></div>
+            <form id="siparisForm" novalidate>
+              <div class="alan">
+                <label for="ad">Ad Soyad *</label>
+                <input type="text" id="ad" autocomplete="name">
+                <div class="hata-mesaj" id="adHata"></div>
+              </div>
+              <div class="alan">
+                <label for="telefon">Telefon *</label>
+                <input type="tel" id="telefon" placeholder="0532 123 45 67" autocomplete="tel">
+                <div class="hata-mesaj" id="telefonHata"></div>
+              </div>
+              <div class="alan">
+                <label for="eposta">E-posta (isteğe bağlı)</label>
+                <input type="email" id="eposta" autocomplete="email">
+                <div class="hata-mesaj" id="epostaHata"></div>
+              </div>
+              <div class="alan">
+                <label for="konu">Konu *</label>
+                <select id="konu">
+                  <option value="">Seçiniz...</option>
+                  <option value="siparis">Sipariş vermek istiyorum</option>
+                  <option value="bilgi">Bilgi almak istiyorum</option>
+                  <option value="sikayet">Şikâyet / öneri</option>
+                </select>
+                <div class="hata-mesaj" id="konuHata"></div>
+              </div>
+              <div class="alan">
+                <label for="adres">Teslimat Adresi (sipariş için zorunlu)</label>
+                <textarea id="adres" rows="3"></textarea>
+                <div class="hata-mesaj" id="adresHata"></div>
+              </div>
+              <div class="alan">
+                <label for="mesaj">Mesajınız <small id="sayac">0/300</small></label>
+                <textarea id="mesaj" rows="3"></textarea>
+                <div class="hata-mesaj" id="mesajHata"></div>
+              </div>
+              <button type="submit" class="btn btn-mavi">Gönder</button>
+            </form>
+          </div>
+
+          <aside class="bilgi-kutu">
+            <h3>İletişim Bilgileri</h3>
+            <ul>
+              <li>📍 Dizdariye Mah. Aydın Sok. No:7 ,Büyükçekmece İstanbul</li>
+              <li>📞 0212 882 60 20</li>
+              <li>✉️ info@cigdemsu.example</li>
+              <li>🕘 Hafta içi 08:00–20:00<br>Cumartesi 09:00–18:00</li>
+            </ul>
+            <p><small>Bu bilgiler kurgusaldır.</small></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="alt">
+    <div class="kapsayici">
+      <p>© <span id="yil">2026</span> Çiğdem Su · Web Programlama dersi dönem sonu projesi (örnek amaçlı kurgusal firma)</p>
+      <p>Tel: 0212 882 60 20 · <a href="iletisim.html">Bize ulaşın</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/iletisim.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Çiğdem Su ürünleri: damacana, pet şişe, cam şişe ve maden suyu.">
+  <title>Ürünler | Çiğdem Su</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="kapsayici ust-ic">
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="">Çiğdem Su</a>
+      <button class="menu-btn" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="menuListe">☰</button>
+      <nav aria-label="Ana menü">
+        <ul id="menuListe">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="urunler.html" class="aktif" aria-current="page">Ürünler</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html">İletişim / Sipariş</a></li>
+          <li><a href="urunler.html">🛒 Sepet<span class="sepet-rozet" id="sepetRozet">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="bolum">
+      <div class="kapsayici">
+        <div class="baslik">
+          <h2>Ürünlerimiz</h2>
+          <p>İstediğiniz ürünü sepete ekleyin, sipariş sayfasından tamamlayın.</p>
+        </div>
+
+        <div class="arac-cubugu">
+          <div class="filtreler" id="filtreler" role="group" aria-label="Kategori filtresi">
+            <button class="filtre-btn aktif" data-kategori="hepsi">Hepsi</button>
+            <button class="filtre-btn" data-kategori="damacana">Damacana</button>
+            <button class="filtre-btn" data-kategori="pet">Pet Şişe</button>
+            <button class="filtre-btn" data-kategori="cam">Cam Şişe</button>
+            <button class="filtre-btn" data-kategori="soda">Maden Suyu</button>
+            <button class="filtre-btn" data-kategori="hizmet">Hizmet</button>
+          </div>
+          <input type="search" id="arama" placeholder="Ürün ara..." aria-label="Ürün ara">
+        </div>
+
+        <div class="urun-duzen">
+          <div>
+            <div class="urun-listesi" id="urunListesi"></div>
+            <p class="bos-mesaj" id="sonucYok" hidden>Aramanıza uygun ürün bulunamadı.</p>
+          </div>
+          <aside class="sepet-kutu" aria-label="Sepet">
+            <h2>🛒 Sepetim</h2>
+            <div id="sepetIcerik"></div>
+            <div class="sepet-toplam"><span>Toplam</span><span id="sepetToplam">0 TL</span></div>
+            <p class="kargo-not" id="kargoNot"></p>
+            <a class="btn btn-mavi btn-kucuk" href="iletisim.html">Siparişi Tamamla</a>
+            <button class="btn btn-kucuk" id="sepetTemizle" style="background:#eee">Temizle</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="alt">
+    <div class="kapsayici">
+      <p>© <span id="yil">2026</span> Çiğdem Su · Web Programlama dersi dönem sonu projesi (örnek amaçlı kurgusal firma)</p>
+      <p>Tel: 0212 555 01 23 · <a href="iletisim.html">Bize ulaşın</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/urunler.js"></script>
+</body>
+</html>

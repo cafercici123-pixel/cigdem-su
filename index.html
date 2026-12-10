@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Çiğdem Su: damacana, pet ve cam şişe su teslimatı.">
+  <title>Ana Sayfa | Çiğdem Su</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="kapsayici ust-ic">
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="">Çiğdem Su</a>
+      <button class="menu-btn" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="menuListe">☰</button>
+      <nav aria-label="Ana menü">
+        <ul id="menuListe">
+          <li><a href="index.html" class="aktif" aria-current="page">Ana Sayfa</a></li>
+          <li><a href="urunler.html">Ürünler</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html">İletişim / Sipariş</a></li>
+          <li><a href="urunler.html">🛒 Sepet<span class="sepet-rozet" id="sepetRozet">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="kahraman">
+      <div class="kapsayici kahraman-ic">
+        <div>
+          <h1>Temiz su, kapınıza kadar.</h1>
+          <p>Çiğdem Su ile damacana, pet şişe ve cam şişe sular aynı gün kapınızda. Ev, ofis ve işyerleri için güvenilir teslimat.</p>
+          <a class="btn" href="urunler.html">Ürünleri Gör</a>
+          <a class="btn btn-cizgi" href="iletisim.html">Sipariş Ver</a>
+        </div>
+        <img src="images/hero.svg" alt="Çiğdem Su damacanası çizimi">
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="kapsayici">
+        <div class="baslik">
+          <h2>Neden Çiğdem Su?</h2>
+          <p>Size en yakın sucu olmanın üç nedeni</p>
+        </div>
+        <div class="izgara">
+          <div class="kart"><div class="ikon" aria-hidden="true">🚚</div><h3>Aynı Gün Teslimat</h3><p>14:00'a kadar verilen siparişler aynı gün teslim edilir.</p></div>
+          <div class="kart"><div class="ikon" aria-hidden="true">✅</div><h3>Hijyenik ve Güvenli</h3><p>Damacanalar her dolumdan önce yıkanır ve kontrol edilir.</p></div>
+          <div class="kart"><div class="ikon" aria-hidden="true">💳</div><h3>Uygun Fiyat</h3><p>150 TL ve üzeri siparişlerde teslimat ücretsizdir.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum acik">
+      <div class="kapsayici">
+        <div class="baslik">
+          <h2>Öne Çıkan Ürünler</h2>
+          <p>En çok tercih edilen ürünlerimiz</p>
+        </div>
+        <div class="izgara" id="oneCikan"></div>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="kapsayici">
+        <div class="baslik">
+          <h2>Ne Kadar Suya İhtiyacınız Var?</h2>
+          <p>Kişi başı günde yaklaşık 2 litre hesabıyla ihtiyacınızı öğrenin</p>
+        </div>
+        <div class="hesap-kutu">
+          <form id="hesapForm" novalidate>
+            <div class="alan">
+              <label for="kisi">Kaç kişisiniz?</label>
+              <input type="number" id="kisi" min="1" value="4">
+            </div>
+            <div class="alan">
+              <label for="gun">Kaç günlük su almak istiyorsunuz?</label>
+              <input type="number" id="gun" min="1" value="7">
+            </div>
+            <button type="submit" class="btn btn-mavi">Hesapla</button>
+          </form>
+          <div class="hesap-sonuc" id="hesapSonuc" aria-live="polite">Sonuç burada görünecek.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="alt">
+    <div class="kapsayici">
+      <p>© <span id="yil">2026</span> Çiğdem Su · Web Programlama dersi dönem sonu projesi (örnek amaçlı kurgusal firma)</p>
+      <p>Tel: 0212 882 60 20 · <a href="iletisim.html">Bize ulaşın</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
