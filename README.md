@@ -2,7 +2,7 @@
 
 Web Programlama (MBLP213) dersi dönem sonu projesi: kurgusal bir sucu firması olan **Çiğdem Su** için hazırlanmış, çok sayfalı ve mobil uyumlu web sitesi.
 
-**Canlı site:** https://cafercici123.github.io/cigdem-su/  *(GitHub Pages'e yükledikten sonra güncelleyin)*
+**Canlı site:** https://cafercici123-pixel.github.io/cigdem-su/  *(GitHub Pages'e yükledikten sonra güncelleyin)*
 
 ## Amaç
 Ev ve işyerlerinin damacana, pet şişe ve cam şişe su ürünlerini inceleyip sepete ekleyebileceği ve sipariş talebi gönderebileceği basit bir sucu sitesi.
